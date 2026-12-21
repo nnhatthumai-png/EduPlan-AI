@@ -1,0 +1,6 @@
+{
+  "name": "EduPlan AI — Trợ lý tạo Kế hoạch dạy học & Bài kiểm tra",
+  "description": "Ứng dụng hỗ trợ giáo viên và sinh viên sư phạm trích xuất nội dung sách giáo khoa PDF theo phạm vi, kiểm tra xác nhận chống sai lệch trước khi tạo Kế hoạch dạy học chuẩn sư phạm và bài kiểm tra đánh giá có đáp án.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
